@@ -3,7 +3,7 @@
         'name' => 'code-atlantic/content-control',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => 'b93af6f821c8f0e6fc3220fe0fd44ba21875cd11',
+        'reference' => 'c97fc1206d169d5d07a7d244c7b4d329a3a11acb',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'code-atlantic/content-control' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => 'b93af6f821c8f0e6fc3220fe0fd44ba21875cd11',
+            'reference' => 'c97fc1206d169d5d07a7d244c7b4d329a3a11acb',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
