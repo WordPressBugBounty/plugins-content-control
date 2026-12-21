@@ -1,1 +1,1 @@
-<?php return array('dependencies' => array('content-control-core-data', 'content-control-utils', 'lodash', 'react', 'wp-components', 'wp-compose', 'wp-core-data', 'wp-data', 'wp-element', 'wp-i18n', 'wp-keycodes', 'wp-primitives'), 'version' => '7f4b4f8aa3721e900183');
+<?php return array('dependencies' => array('content-control-core-data', 'content-control-utils', 'lodash', 'react', 'wp-components', 'wp-compose', 'wp-core-data', 'wp-data', 'wp-element', 'wp-i18n', 'wp-keycodes', 'wp-primitives'), 'version' => '72cfc1d93c0111d7546f');
